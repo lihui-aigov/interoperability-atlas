@@ -5,6 +5,18 @@ Automated runs via `scripts/curate-atlas.mjs` enforce HTTP `200–399` source re
 
 ---
 
+## [2026.11.9] — 2026-11-30 (`gh-run-46384259291`)
+
+- **Change Type:** `new_mapping`
+- **Summary:** Added three cross-jurisdictional clause mappings across ASEAN, Council of Europe CETS 225, and AU Continental AI Strategy and published a governance spotlight on EU Implementing Regulation 2026/2487 AI sandboxes.
+- **News Spotlight Published:** `spot-eu-sandbox-reg-2026-2487-agentic` — *EU Harmonized AI Sandbox Rules Enter Into Force (1 December 2026) Amid High-Risk Deferral—Testing Public-Sector Agentic AI Governance* ([Source](https://eur-lex.europa.eu/eli/reg_impl/2026/2487/oj/eng))
+- **Verified Mappings Added (3):**
+  - `delta` · **ASEAN AI Guide (2024) Part C §3 & Expanded GenAI Guide (2025) §3.4** (`uc-tax-audit-scoring` → `ctrl-post-market` → `inst-asean-guide`) — [Verified Source](https://asean.org/wp-content/uploads/2025/01/Expanded-ASEAN-Guide-on-AI-Governance-and-Ethics-Generative-AI.pdf)
+  - `friction` · **CoE AI Convention (CETS 225) Art. 16 & Art. 14(2) vs. EU AI Act Art. 72 (Reg. 2026/1744).** (`uc-public-defender-triage` → `ctrl-post-market` → `inst-coe-treaty`) — [Verified Source](https://rm.coe.int/1680afae3c)
+  - `friction` · **AU Continental AI Strategy Focus Areas 2–3 vs. EU AI Act Art. 53(1)(a) & Annex XI §1(2)(e).** (`uc-grid-infrastructure` → `ctrl-env-footprint` → `inst-au-strategy`) — [Verified Source](https://au.int/en/documents/20240809/continental-artificial-intelligence-strategy)
+- **Source Reference:** ASEAN Guide (2024/2025); CoE CETS 225; AU Continental AI Strategy (2024); Commission Implementing Regulation (EU) 2026/2487
+- **Dataset Totals:** 13 Use Cases · 8 Operational Controls · 9 Global Instruments · 132 Verified Citations
+
 ## [2026.11.8] — 2026-11-23 (`gh-run-45139699901`)
 
 - **Change Type:** `new_mapping`

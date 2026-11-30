@@ -1,18 +1,36 @@
 {
   "metadata": {
     "atlasName": "Open Atlas of AI Governance Interoperability",
-    "datasetVersion": "2026.11.8",
+    "datasetVersion": "2026.11.9",
     "schemaVersion": "1.2.0",
-    "lastUpdated": "2026-11-23T08:38:04.255Z",
+    "lastUpdated": "2026-11-30T08:47:53.071Z",
     "maintainer": "Lihui Xu (@lihui-aigov) · Independent Research (Personal Capacity)",
     "repositoryWorkflow": ".github/workflows/autonomous-curator.yml",
     "totalCounts": {
       "useCases": 13,
       "controls": 8,
       "instruments": 9,
-      "mappings": 129
+      "mappings": 132
     },
     "recentUpdates": [
+      {
+        "id": "upd-2026-11-30-rsoo",
+        "timestamp": "2026-11-30T08:47:53.071Z",
+        "runId": "gh-run-46384259291",
+        "changeType": "new_mapping",
+        "summary": "Added three cross-jurisdictional clause mappings across ASEAN, Council of Europe CETS 225, and AU Continental AI Strategy and published a governance spotlight on EU Implementing Regulation 2026/2487 AI sandboxes.",
+        "affectedIds": [
+          "uc-agentic-public-service",
+          "uc-tax-audit-scoring",
+          "ctrl-post-market",
+          "inst-asean-guide",
+          "uc-public-defender-triage",
+          "inst-coe-treaty",
+          "uc-grid-infrastructure",
+          "ctrl-env-footprint"
+        ],
+        "sourceReference": "ASEAN Guide (2024/2025); CoE CETS 225; AU Continental AI Strategy (2024); Commission Implementing Regulation (EU) 2026/2487"
+      },
       {
         "id": "upd-2026-11-23-znop",
         "timestamp": "2026-11-23T08:38:04.255Z",
@@ -2709,9 +2727,159 @@
         "Verify whether confidential EU AI Office technical filings can be summarized for public green-procurement compliance without breaching trade-secret clauses.",
         "Benchmark model resource consumption against ISO/IEC 21031 Software Carbon Intensity metrics and UNESCO Recommendation §§84-85 proportionality goals."
       ]
+    },
+    {
+      "id": "map-tax-audit--post-mar-asean-gu",
+      "useCaseId": "uc-tax-audit-scoring",
+      "controlId": "ctrl-post-market",
+      "instrumentId": "inst-asean-guide",
+      "alignmentType": "delta",
+      "clauseCitation": "ASEAN AI Guide (2024) Part C §3 & Expanded GenAI Guide (2025) §3.4",
+      "rationale": "Pairs continuous live monitoring for input data drift and performance degradation with evaluation of reinforcement bias when production audit outcomes feed back into training loops, reinforced by regional incident-logging protocols.",
+      "sourceUrl": "https://asean.org/wp-content/uploads/2025/01/Expanded-ASEAN-Guide-on-AI-Governance-and-Ethics-Generative-AI.pdf",
+      "lastVerified": "2026-11-30",
+      "sectionAnchor": "Part C, Section 3 (Operations Management) & Section 3.4 (Incident Reporting).",
+      "clauseExcerpt": "Part C Section 3 of the 2024 ASEAN Guide directs deployers to maintain continuous post-deployment monitoring for input data drift, performance degradation, and reinforcement bias in self-learning loops. Section 3.4 of the 2025 Expanded GenAI Guide supplements this with structured incident logging and escalation workflows.",
+      "verificationSteps": [
+        "Configure automated drift monitors comparing live tax-scoring feature distributions against baseline validation cohorts.",
+        "Audit feedback pipelines to prevent past audit selection outcomes from creating unmitigated reinforcement bias in model retraining.",
+        "Maintain an incident log and escalation runbook aligned with ASEAN GenAI Guide Section 3.4 reporting triggers."
+      ]
+    },
+    {
+      "id": "map-public-def-post-mar-coe-trea",
+      "useCaseId": "uc-public-defender-triage",
+      "controlId": "ctrl-post-market",
+      "instrumentId": "inst-coe-treaty",
+      "alignmentType": "friction",
+      "clauseCitation": "CoE AI Convention (CETS 225) Art. 16 & Art. 14(2) vs. EU AI Act Art. 72 (Reg. 2026/1744).",
+      "rationale": "CETS 225 mandates continuous iterative lifecycle risk monitoring and moratoria assessments for systems affecting judicial integrity, creating temporal friction with EU Digital Omnibus Regulation (EU) 2026/1744 which deferred binding Annex III Art. 72 post-market monitoring until 2 December 2027.",
+      "sourceUrl": "https://rm.coe.int/1680afae3c",
+      "lastVerified": "2026-11-30",
+      "sectionAnchor": "Chapter V, Article 16 & Chapter III, Article 14(2).",
+      "clauseExcerpt": "Article 16 of CETS No. 225 requires Parties to establish iterative risk and impact management processes across the AI lifecycle, including assessing moratoria or bans where human rights or rule-of-law risks arise. Article 14(2)(a)-(c) obligates accessible remedies, documentation, and contestation rights for affected individuals.",
+      "verificationSteps": [
+        "Implement continuous post-deployment monitoring for judicial-triage bias and procedural fairness metrics prior to the December 2027 EU AI Act Art. 72 deadline.",
+        "Establish a standing moratorium trigger and human-rights review board to evaluate suspension if triage disparities emerge.",
+        "Log case-triage outputs and notice records so legal-aid applicants can exercise Article 14(2) remedy rights."
+      ]
+    },
+    {
+      "id": "map-grid-infra-env-foot-au-strat",
+      "useCaseId": "uc-grid-infrastructure",
+      "controlId": "ctrl-env-footprint",
+      "instrumentId": "inst-au-strategy",
+      "alignmentType": "friction",
+      "clauseCitation": "AU Continental AI Strategy Focus Areas 2–3 vs. EU AI Act Art. 53(1)(a) & Annex XI §1(2)(e).",
+      "rationale": "The AU Strategy treats data-centre energy, water consumption, and e-waste across training and inference as core procurement risks, conflicting with EU AI Act Annex XI which restricts mandatory energy disclosure to upstream GPAI providers and omits water and inference footprints for Annex III grid deployers.",
+      "sourceUrl": "https://au.int/en/documents/20240809/continental-artificial-intelligence-strategy",
+      "lastVerified": "2026-11-30",
+      "sectionAnchor": "Focus Area 2 (Infrastructure) & Focus Area 3 (Minimising Risks).",
+      "clauseExcerpt": "Focus Areas 2 and 3 of the AU Continental AI Strategy highlight sustainable AI infrastructure and risk minimization, addressing data-centre energy demand, water use, and e-waste across the AI lifecycle. By contrast, EU AI Act Annex XI Section 1(2)(e) limits mandatory energy documentation to GPAI model training estimates.",
+      "verificationSteps": [
+        "Require grid-dispatch AI vendors to disclose both training and continuous inference energy and water-cooling metrics in procurement tenders.",
+        "Benchmark substation load-balancing models for compute-efficiency and hardware lifecycle e-waste reduction.",
+        "Maintain separate environmental telemetry logs beyond EU GPAI Annex XI summaries to satisfy AU sustainability procurement criteria."
+      ]
     }
   ],
   "spotlights": [
+    {
+      "id": "spot-eu-sandbox-reg-2026-2487-agentic",
+      "publishedDate": "2026-11-30",
+      "headline": "EU Harmonized AI Sandbox Rules Enter Into Force (1 December 2026) Amid High-Risk Deferral—Testing Public-Sector Agentic AI Governance",
+      "newsSourceTitle": "Commission Implementing Regulation (EU) 2026/2487 on AI Regulatory Sandboxes",
+      "newsSourceUrl": "https://eur-lex.europa.eu/eli/reg_impl/2026/2487/oj/eng",
+      "regionTag": "EU / Global",
+      "linkedUseCaseId": "uc-agentic-public-service",
+      "eventSummary": "On 10 November 2026, the European Commission adopted Implementing Regulation (EU) 2026/2487, entering into force on 1 December 2026 to establish uniform EU-wide AI regulatory sandbox plans, real-world testing safeguards, and mutually recognized exit reports under EU AI Act Article 58(1). The rules arrive after Regulation (EU) 2026/1744 deferred Annex III high-risk duties to 2 December 2027 and follow the EU AI Act Scientific Panel's 9 October 2026 session on model loss-of-control and monitorability.",
+      "coreGovernanceQuestion": "Can public-sector agencies rely on EU harmonized sandbox exit reports and delayed Annex III timelines when APAC and U.S. regimes already mandate production-grade agent inventories, deterministic tool boundaries, and tested kill switches?",
+      "evidenceArguments": [
+        {
+          "claim": "EU Implementing Regulation 2026/2487 standardizes sandbox exit reports and conditional Article 57(12) fines protection without granting pre-market conformity clearance.",
+          "supportingCitations": [
+            "Implementing Regulation (EU) 2026/2487 Art. 5–6",
+            "EU AI Act Art. 57(12) & Art. 58(1)"
+          ]
+        },
+        {
+          "claim": "Digital Omnibus Regulation (EU) 2026/1744 deferred Annex III duties to 2 December 2027 while Article 50 transparency and GPAI enforcement remain active in 2026.",
+          "supportingCitations": [
+            "Regulation (EU) 2026/1744",
+            "EU AI Act Art. 50 & Art. 101"
+          ]
+        },
+        {
+          "claim": "APAC regulators already require central agent identity catalogs, scoped permissions, full prompt-and-tool logging, and operational kill switches.",
+          "supportingCitations": [
+            "Singapore IMDA Agentic AI Framework v1.5 §§2.1.2, 2.3.1",
+            "MAS Guidelines on AI Risk Management §§5.3, 5.23",
+            "South Korea AI Basic Act Art. 31 & Art. 34"
+          ]
+        }
+      ],
+      "interoperabilityBottleneck": "Public-sector agencies face a temporal and evidentiary split: EU Digital Omnibus deferred binding Annex III conformity to December 2027 and routed near-term oversight into Implementing Regulation (EU) 2026/2487 sandboxes whose exit reports do not confer legal clearance, whereas Singapore (IMDA v1.5 / MAS Oct 2026) and South Korea (AI Basic Act, Jan 2026) already expect production-grade agent inventories, advance user disclosures, deterministic tool boundaries, and tested kill switches.",
+      "engineeringTranslation": "Deployers should implement a unified AI Agent Control Plane comprising a central agent identity catalog with scoped RBAC/OAuth tokens, deterministic policy and MCP tool-call allowlists outside the prompt layer, tamper-evident execution and reasoning ledgers, deny-by-default human approval gates with tested kill switches, and pre-interaction notice with machine-readable provenance watermarking.",
+      "jurisdictionViews": [
+        {
+          "lensId": "global-multilateral",
+          "lensLabel": "Global Multilateral (CoE CETS 225 & UNESCO).",
+          "stanceSummary": "CETS No. 225 Article 13 directs Parties to establish supervised testing environments while Article 16 mandates iterative lifecycle risk assessment; despite EU ratification in May 2026, the treaty awaits five total ratifications for entry into force while UNESCO supplies baseline Ethical Impact Assessment methods.",
+          "citedClauses": [
+            "CoE CETS 225 Art. 13 & Art. 16",
+            "Council Decision (EU) 2026/1080",
+            "UNESCO Recommendation §§50–53"
+          ],
+          "leverageOrBlindSpot": "Provides a treaty-level safe-innovation mandate, though enforcement awaits five-state ratification."
+        },
+        {
+          "lensId": "eu",
+          "lensLabel": "European Union (AI Act, Omnibus & Reg. 2026/2487).",
+          "stanceSummary": "Implementing Regulation 2026/2487 standardizes sandbox plans and exit reports from 1 December 2026 alongside active Article 50 transparency duties, while Regulation 2026/1744 defers Annex III high-risk conformity to 2 December 2027.",
+          "citedClauses": [
+            "Implementing Regulation (EU) 2026/2487 Art. 5–6",
+            "Regulation (EU) 2026/1744",
+            "EU AI Act Art. 50 & Art. 57(12)"
+          ],
+          "leverageOrBlindSpot": "Sandbox exit reports accelerate conformity evidence and provide conditional fine protection, but do not shield deployers from liability or substitute for Annex III certification."
+        },
+        {
+          "lensId": "apac-asean",
+          "lensLabel": "APAC & ASEAN (Singapore IMDA/MAS, South Korea, ASEAN).",
+          "stanceSummary": "APAC regimes enforce runtime controls immediately via Singapore IMDA Agentic AI Framework v1.5, MAS October 2026 kill-switch and prompt-logging guidelines, South Korea's active AI Basic Act, and ASEAN's Expanded GenAI Guide.",
+          "citedClauses": [
+            "IMDA Agentic AI Framework v1.5 §§2.1.2, 2.2.2, 2.3.1",
+            "MAS AI Risk Management Guidelines §§5.3, 5.23",
+            "South Korea AI Basic Act Art. 31 & Art. 34",
+            "ASEAN Expanded GenAI Guide §§3.4–3.5"
+          ],
+          "leverageOrBlindSpot": "Strong operational specificity for live agents, requiring production controls that EU sandbox pilots might otherwise postpone."
+        },
+        {
+          "lensId": "africa-latam",
+          "lensLabel": "Africa & Latin America (AU Strategy & Brazil PL 2338).",
+          "stanceSummary": "The AU Continental AI Strategy promotes national regulatory sandboxes backed by enforceable data protection laws during Phase 1, while Brazil's PL 2338/2023 remains in committee so public-sector agents are governed by LGPD Article 20 review rights.",
+          "citedClauses": [
+            "AU Continental AI Strategy (2024) Phase 1",
+            "Brazil LGPD Art. 20",
+            "Brazil PL 2338/2023"
+          ],
+          "leverageOrBlindSpot": "Relies heavily on existing data-protection contestation rules while standalone AI statutes and continental sandboxes mature."
+        },
+        {
+          "lensId": "standards-us",
+          "lensLabel": "Technical Standards & U.S. (ISO 42001, EN 18286, NIST).",
+          "stanceSummary": "EU citation of EN 18286 complements ISO/IEC 42001 monitoring and logging controls and NIST AI RMF / AI 600-1 resilience measures, alongside U.S. Executive Order 14409 enforcement and January 2027 state ADMT/AI mandates.",
+          "citedClauses": [
+            "EN 18286",
+            "ISO/IEC 42001 Clause 9.1 & A.6.2.4–A.6.2.8",
+            "NIST AI RMF MEASURE 2.4, 2.6 & 2.7",
+            "U.S. EO 14409 / Colorado SB 26-189 / California CCPA ADMT"
+          ],
+          "leverageOrBlindSpot": "Harmonized technical telemetry bridges EU sandbox evidence with U.S. state ADMT audits and APAC runtime expectations."
+        }
+      ]
+    },
     {
       "id": "spot-eu-ai-office-art91-agent-rfi",
       "publishedDate": "2026-11-23",
